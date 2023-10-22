@@ -8,14 +8,14 @@ Here's the current pages:
 
 **Project Details:**
 
-[S-Curve Project Statement](https://github.com/TheRealBeef/LinuxCNC-CMake/wiki/S%E2%80%90Curve-Project-Statement)
+[S-Curve Project Statement](https://github.com/grotius-cnc/linuxcnc/wiki/S%E2%80%90Curve-Project-Statement)
 ***
 **Definitions**
 
-[LinuxCNC Module Definitions](https://github.com/TheRealBeef/LinuxCNC-CMake/wiki/LinuxCNC-Module-Definitions)
+[LinuxCNC Module Definitions](https://github.com/grotius-cnc/linuxcnc/wiki/LinuxCNC-Module-Definitions)
 
-[Functions in TPMOD](https://github.com/TheRealBeef/LinuxCNC-CMake/wiki/Functions-in-Trajectory-Planning-Module)
+[Functions in TPMOD](https://github.com/grotius-cnc/linuxcnc/wiki/Functions-in-Trajectory-Planning-Module)
 ***
 **How Things Work**
 
-[Motion Planning Overview](https://github.com/TheRealBeef/LinuxCNC-CMake/wiki/Motion-Planning-Overview)
+[Motion Planning Overview](https://github.com/grotius-cnc/linuxcnc/wiki/Motion-Planning-Overview)
